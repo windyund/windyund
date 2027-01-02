@@ -104,11 +104,11 @@
 
 ## Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [2026 年度总结](https://www.peterjxl.com/2026/summary)
+- [新闻合订本 2026-12](https://www.peterjxl.com/News/2026-12)
+- [2026 年 12 月记](https://www.peterjxl.com/2026/12)
 - [新闻合订本 2026-11](https://www.peterjxl.com/News/2026-11)
 - [2026 年 11 月记](https://www.peterjxl.com/2026/11)
-- [新闻合订本 2026-10](https://www.peterjxl.com/News/2026-10)
-- [2026 年 10 月记](https://www.peterjxl.com/2026/10)
-- [2026 年 9 月记](https://www.peterjxl.com/2026/9)
 <!-- BLOG-POST-LIST:END -->  
 
 <br/>  
